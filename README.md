@@ -2,7 +2,7 @@
 
 This repository contains a fully optimized, end-to-end data cleaning, Exploratory Data Analysis (EDA), and Feature Engineering pipeline for the Kaggle House Prices competition. The project is designed as a standalone notebook that automates data acquisition and engineering via API integration without hardcoding raw datasets.
 
-## 🚀 Key Features Implemented
+## Key Features Implemented
 
 * **Dynamic Data Retrieval:** Automated data download and cross-environment isolation using the `kagglehub` API token structure (ensuring a One-Click Run environment).
 * **Memory Optimization:** Advanced data-type downcasting (e.g., converting strings to categorical types, downsizing integers/floats) to dramatically reduce memory footprint during execution.
@@ -14,7 +14,7 @@ This repository contains a fully optimized, end-to-end data cleaning, Explorator
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```text
 ├── Lama E. A. Barhoom - 2320221055- Ass1.ipynb   # Main Google Colab Notebook (Contains the entire pipeline)
